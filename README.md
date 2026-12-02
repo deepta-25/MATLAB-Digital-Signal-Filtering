@@ -32,3 +32,23 @@ MATLAB execution results (2 December 2026):
 | IIR (causal) | 11.22 | 0.1946 | 8.07 |
 
 The FIR and IIR filters reduced RMSE by approximately 84.47% and 60.50%, respectively. The time-domain comparison, single-sided spectrum and frequency response were generated successfully. Both filters attenuated high-frequency interference. FIR metrics compensate group delay while IIR metrics include causal phase distortion; the comparison is specific to this experiment.
+
+## Simulation plots
+
+### Time-domain comparison
+
+![Time-domain comparison of clean, noisy, FIR and IIR signals](time_domain.png)
+
+Both filters reduce rapid fluctuations while retaining the underlying sinusoid. The causal outputs exhibit delay.
+
+### Single-sided FFT spectrum
+
+![Single-sided FFT spectrum](frequency_spectrum.png)
+
+The filtered spectra show attenuation of high-frequency interference, including the 180 Hz component. The screenshot is zoomed and does not show the 10 Hz peak.
+
+### Filter frequency response
+
+![FIR and IIR filter frequency response](filter_response.png)
+
+The moving-average FIR exhibits periodic attenuation nulls, while the first-order IIR exhibits a smooth low-pass response. These plots are from the MATLAB simulation described above.
