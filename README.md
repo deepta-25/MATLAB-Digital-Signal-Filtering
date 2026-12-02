@@ -20,3 +20,15 @@ RMSE = sqrt(mean(error^2)).
 
 ## Validation
 Reproducible numerical experiment with assertions. Run the script to generate plots and numerical results.
+
+## Simulation results
+
+MATLAB execution results (2 December 2026):
+
+| Signal | SNR (dB) | RMSE | SNR improvement (dB) |
+|---|---:|---:|---:|
+| Noisy | 3.15 | 0.4926 | — |
+| FIR (delay aligned) | 19.33 | 0.0765 | 16.18 |
+| IIR (causal) | 11.22 | 0.1946 | 8.07 |
+
+The FIR and IIR filters reduced RMSE by approximately 84.47% and 60.50%, respectively. The time-domain comparison, single-sided spectrum and frequency response were generated successfully. Both filters attenuated high-frequency interference. FIR metrics compensate group delay while IIR metrics include causal phase distortion; the comparison is specific to this experiment.
